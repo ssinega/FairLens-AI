@@ -1,0 +1,42 @@
+name: fairlens
+description: FairLens AI — Bias Detection & Fairness Auditing Platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+  google_sign_in: ^6.2.1
+  file_picker: ^6.1.1
+  csv: ^5.1.1
+  fl_chart: ^0.66.2
+  pdf: ^3.10.7
+  printing: ^5.12.0
+  provider: ^6.1.2
+  go_router: ^13.2.0
+  http: ^1.2.1
+  intl: ^0.19.0
+  shimmer: ^3.0.0
+  lottie: ^3.0.0
+  google_fonts: ^6.1.0
+  uuid: ^4.3.3
+  url_launcher: ^6.2.6
+  flutter_animate: ^4.5.0
+  percent_indicator: ^4.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sample_data/
+    - assets/images/
